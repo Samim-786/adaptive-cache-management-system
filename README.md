@@ -1,3 +1,5 @@
+Author: Samim Aktar
+
 # Adaptive Cache Management System
 
 A C++17, menu-driven console application that implements and benchmarks five
